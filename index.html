@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Hand Gesture Recognition</title>
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- CHART JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+
+  <div class="bg one"></div>
+  <div class="bg two"></div>
+
+  <!-- MAIN DASHBOARD -->
+
+  <div class="dashboard">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+      <h1>
+        <i class="fa-solid fa-hand"></i>
+        Hand Gesture Recognition
+      </h1>
+
+      <p>
+        AI Based Gesture Detection &
+        Classification System
+      </p>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats">
+
+      <div class="card">
+
+        <h2>Total Gestures</h2>
+
+        <span>12</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Training Images</h2>
+
+        <span>15,000</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Accuracy</h2>
+
+        <span>96%</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Recognition Speed</h2>
+
+        <span>0.2s</span>
+
+      </div>
+
+    </div>
+
+    <!-- RECOGNITION PANEL -->
+
+    <div class="recognition-box">
+
+      <h2>Upload Gesture Image</h2>
+
+      <p>
+        Upload a hand image to classify
+        the gesture.
+      </p>
+
+      <input
+      type="file"
+      id="imageInput"
+      accept="image/*">
+
+      <button id="predictBtn">
+
+        Detect Gesture
+
+      </button>
+
+      <!-- PREVIEW -->
+
+      <div class="preview-box">
+
+        <img
+        id="previewImage"
+        src=""
+        alt="Gesture Preview">
+
+      </div>
+
+      <!-- RESULT -->
+
+      <div id="result">
+
+        Gesture Prediction Here
+
+      </div>
+
+    </div>
+
+    <!-- CHARTS -->
+
+    <div class="charts">
+
+      <!-- GESTURE CHART -->
+
+      <div class="chart-box">
+
+        <h2>Gesture Dataset Distribution</h2>
+
+        <canvas id="gestureChart"></canvas>
+
+      </div>
+
+      <!-- ACCURACY -->
+
+      <div class="chart-box">
+
+        <h2>Model Performance</h2>
+
+        <canvas id="accuracyChart"></canvas>
+
+      </div>
+
+    </div>
+
+    <!-- INSIGHTS -->
+
+    <div class="insights">
+
+      <h2>Key Insights</h2>
+
+      <ul>
+
+        <li>
+          CNN and ML models improve
+          gesture recognition accuracy.
+        </li>
+
+        <li>
+          Real-time gesture recognition
+          enables touchless interaction.
+        </li>
+
+        <li>
+          Dataset quality significantly
+          affects prediction performance.
+        </li>
+
+        <li>
+          Hand tracking improves
+          gesture detection speed.
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
